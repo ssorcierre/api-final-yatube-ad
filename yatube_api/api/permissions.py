@@ -14,4 +14,3 @@ class IsAuthorOrReadOnly(BasePermission):
             return True
 
         return obj.author == request.user
-        
